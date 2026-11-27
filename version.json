@@ -1,0 +1,16 @@
+﻿{
+    "latestVersionCode":  1,
+    "latestVersionName":  "1.0.0",
+    "minSupportedVersionCode":  1,
+    "forceUpdate":  true,
+    "apkUrl":  "https://github.com/galangrizkyp48-droid/bolapintar-releases/releases/download/v1.0.0/BolaPintar-v1.0.0.apk",
+    "sha256":  "3ab2d09145c867e2bd9073b0de9b3ec4dd5a8249c7740c9796e1ef9b39f60f02",
+    "releasedAt":  "2026-11-28T06:20:02.6190308+07:00",
+    "changelog":  [
+                      "Mesin analitik Negative Binomial Dixon-Coles v2 (teruji 4.726 laga)",
+                      "54 liga resmi global + filter LIVE real-time 8 detik",
+                      "Kartu Statistik \u0026 Kejadian Penting terpisah (scrollable \u0026 auto-ikuti terbaru)",
+                      "Notifikasi Android nyata untuk gol, kartu merah \u0026 hasil tebakan",
+                      "Rekap Akurasi Semua Liga (Hari Ini, 3 Hari, 1 Minggu, 1 Bulan, 3 Bulan, Lifetime)"
+                  ]
+}
