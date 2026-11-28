@@ -1,15 +1,15 @@
 {
-    "latestVersionCode":  2,
-    "latestVersionName":  "1.0.1",
-    "minSupportedVersionCode":  2,
+    "latestVersionCode":  3,
+    "latestVersionName":  "1.0.2",
+    "minSupportedVersionCode":  3,
     "forceUpdate":  true,
-    "apkUrl":  "https://github.com/galangrizkyp48-droid/bolapintar-releases/releases/download/v1.0.1/BolaPintar-v1.0.1.apk",
-    "sha256":  "7b787268f627f45fcb309aab858704ff3cbf44d194215c6780111cd1193dbbfa",
-    "releasedAt":  "2026-11-28T06:50:16.8600006+07:00",
+    "apkUrl":  "https://github.com/galangrizkyp48-droid/bolapintar-releases/releases/download/v1.0.2/BolaPintar-v1.0.2.apk",
+    "sha256":  "93827ab286b0ce241505ff0a028cfbe261653eb5842fa74f85809abd6d60aa9e",
+    "releasedAt":  "2026-11-28T07:05:28.0139402+07:00",
     "changelog":  [
-                      "Perbaikan konsistensi Pilihan Utama: layar utama \u0026 detail kartu kini 100% identik di semua pertandingan",
-                      "Tab Akurasi kini 100% murni pra-kickoff (anti-bias, nol data susulan) + snapshot otomatis Besok (+1)",
-                      "Splash Loading Screen beranimasi 2 tahap bertema Analitik Sepak Bola \u0026 Developer Galang Ganteng Idaman Cihuy",
-                      "Pop-up Disclaimer Analisa resmi dari Developer Galang Cihuy"
+                      "Optimasi performa besar-besaran: hentikan polling berlebih saat tidak ada laga live, React.memo, content-visibility \u0026 batching gulir 60fps",
+                      "Fitur Filter \u0026 Urutkan lengkap: urutkan berdasar Rating Rumus Tertinggi, Peluang %, Gol Ramai, Odds, Value +EV, serta saringan pasar \u0026 liga",
+                      "Perbaikan real-time Racik Kombinasi: slider Minimal Keyakinan kini langsung menyesuaikan pilihan + mode Seimbang/Aman/Odds Tinggi \u0026 Variasi Lain",
+                      "Default halaman Akurasi kini langsung menampilkan periode Hari Ini"
                   ]
 }
