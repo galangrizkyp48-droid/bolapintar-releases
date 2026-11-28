@@ -1,15 +1,14 @@
 {
-    "latestVersionCode":  3,
-    "latestVersionName":  "1.0.2",
-    "minSupportedVersionCode":  3,
+    "latestVersionCode":  4,
+    "latestVersionName":  "1.0.3",
+    "minSupportedVersionCode":  4,
     "forceUpdate":  true,
-    "apkUrl":  "https://github.com/galangrizkyp48-droid/bolapintar-releases/releases/download/v1.0.2/BolaPintar-v1.0.2.apk",
-    "sha256":  "93827ab286b0ce241505ff0a028cfbe261653eb5842fa74f85809abd6d60aa9e",
-    "releasedAt":  "2026-11-28T07:05:28.0139402+07:00",
+    "apkUrl":  "https://github.com/galangrizkyp48-droid/bolapintar-releases/releases/download/v1.0.3/BolaPintar-v1.0.3.apk",
+    "sha256":  "4b0d4c70f5eace0a5f762a2f7bc318f48176753ff27fa5d1e54509eda82fb8bc",
+    "releasedAt":  "2026-11-28T07:18:50.4509637+07:00",
     "changelog":  [
-                      "Optimasi performa besar-besaran: hentikan polling berlebih saat tidak ada laga live, React.memo, content-visibility \u0026 batching gulir 60fps",
-                      "Fitur Filter \u0026 Urutkan lengkap: urutkan berdasar Rating Rumus Tertinggi, Peluang %, Gol Ramai, Odds, Value +EV, serta saringan pasar \u0026 liga",
-                      "Perbaikan real-time Racik Kombinasi: slider Minimal Keyakinan kini langsung menyesuaikan pilihan + mode Seimbang/Aman/Odds Tinggi \u0026 Variasi Lain",
-                      "Default halaman Akurasi kini langsung menampilkan periode Hari Ini"
+                      "Audit menyeluruh konsistensi seluruh 5 tab: Tab Kombinasi kini 100% memakai Rekomendasi Utama tunggal (bestPick) sehingga luar kartu \u0026 dalam detail kartu tidak akan pernah berbeda",
+                      "Tab Pantau: kunci keselarasan dengan riwayat pra-kickoff untuk laga beda hari + banner khusus jika user sengaja mem-pin pasar alternatif dari 24 pasar",
+                      "Gol Per Tim (H1+/A1+) kini aktif default di Racik Kombinasi agar semua rekomendasi utama lolos saringan"
                   ]
 }
