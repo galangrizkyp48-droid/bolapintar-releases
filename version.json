@@ -1,15 +1,15 @@
 {
-    "latestVersionCode":  5,
-    "latestVersionName":  "1.0.4",
-    "minSupportedVersionCode":  5,
-    "forceUpdate":  true,
-    "apkUrl":  "https://github.com/galangrizkyp48-droid/bolapintar-releases/releases/download/v1.0.4/BolaPintar-v1.0.4.apk",
-    "sha256":  "c33793f96f33034dd0d5e57a2eeef8b1ec91fa8d0564f2032789db3118f4084e",
-    "releasedAt":  "2026-11-29T07:04:17.1649652+07:00",
-    "changelog":  [
-                      "Notifikasi kini 100% berbasis kejadian nyata (hapus layanan latar belakang permanen di bar status — hanya muncul saat Gol, Kick-off, Kartu Merah, HT, atau Hasil Akhir)",
-                      "Suara notifikasi khusus bergaya stadion: peluit \u0026 sorak chime untuk Gol/Kejadian Live serta fanfare untuk Hasil Akhir",
-                      "Kamus Padanan Kategori Pasar Internasional di Detail Kartu \u0026 Panduan (mis. A1+ -\u003e Individual Total 2 Over 0.5, H1+ -\u003e Individual Total 1 Over 0.5)",
-                      "Pengecekan Force Update kini via GitHub API real-time (tanpa delay cache 5 menit) + tombol Refresh ikut cek update"
-                  ]
+  "latestVersionCode": 6,
+  "latestVersionName": "1.1.0",
+  "minSupportedVersionCode": 6,
+  "forceUpdate": true,
+  "apkUrl": "https://github.com/galangrizkyp48-droid/bolapintar-releases/releases/download/v1.1.0/BolaPintar-v1.1.0.apk",
+  "sha256": "afd7751f31da98e86da711cb1b41ecb4d9b02ff2bcb5f40348ba0158242440ae",
+  "releasedAt": "2026-11-29T07:53:00+07:00",
+  "changelog": [
+    "Mesin Analitik v3 (teruji ketat 4.726 laga): menggabungkan kualitas peluang Opta xG/xGA, split Kandang vs Tandang, kekuatan liga domestik untuk laga Piala/UCL, dukungan penuh semua garis Over/Under (2.0-3.5), & info cedera resmi EPL",
+    "Tanda jelas di setiap kartu, detail, & kombinasi: mana laga yang memakai Sistem Analisis v3 penuh (v3 xG / H/A / Elo) dan mana liga yang memakai Standar v2 (Klasemen)",
+    "Tampilan bahasa makin sederhana untuk semua kalangan: Meteran Keyakinan 5 level, kategori pasar internasional di semua 24 pasar, serta filter Super Aman (historis ~90%+) & Khusus v3",
+    "Perbaikan bug Skor Paling Mungkin kini 100% REAL-TIME saat laga LIVE (menghitung peluang & Top 3 skor akhir dari skor berjalan + sisa menit) + sinkronisasi skor otomatis di modal detail & jam WIB di Riwayat Akurasi"
+  ]
 }
