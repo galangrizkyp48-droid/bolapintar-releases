@@ -1,14 +1,15 @@
 {
-    "latestVersionCode":  4,
-    "latestVersionName":  "1.0.3",
-    "minSupportedVersionCode":  4,
+    "latestVersionCode":  5,
+    "latestVersionName":  "1.0.4",
+    "minSupportedVersionCode":  5,
     "forceUpdate":  true,
-    "apkUrl":  "https://github.com/galangrizkyp48-droid/bolapintar-releases/releases/download/v1.0.3/BolaPintar-v1.0.3.apk",
-    "sha256":  "4b0d4c70f5eace0a5f762a2f7bc318f48176753ff27fa5d1e54509eda82fb8bc",
-    "releasedAt":  "2026-11-28T07:18:50.4509637+07:00",
+    "apkUrl":  "https://github.com/galangrizkyp48-droid/bolapintar-releases/releases/download/v1.0.4/BolaPintar-v1.0.4.apk",
+    "sha256":  "c33793f96f33034dd0d5e57a2eeef8b1ec91fa8d0564f2032789db3118f4084e",
+    "releasedAt":  "2026-11-29T07:04:17.1649652+07:00",
     "changelog":  [
-                      "Audit menyeluruh konsistensi seluruh 5 tab: Tab Kombinasi kini 100% memakai Rekomendasi Utama tunggal (bestPick) sehingga luar kartu \u0026 dalam detail kartu tidak akan pernah berbeda",
-                      "Tab Pantau: kunci keselarasan dengan riwayat pra-kickoff untuk laga beda hari + banner khusus jika user sengaja mem-pin pasar alternatif dari 24 pasar",
-                      "Gol Per Tim (H1+/A1+) kini aktif default di Racik Kombinasi agar semua rekomendasi utama lolos saringan"
+                      "Notifikasi kini 100% berbasis kejadian nyata (hapus layanan latar belakang permanen di bar status — hanya muncul saat Gol, Kick-off, Kartu Merah, HT, atau Hasil Akhir)",
+                      "Suara notifikasi khusus bergaya stadion: peluit \u0026 sorak chime untuk Gol/Kejadian Live serta fanfare untuk Hasil Akhir",
+                      "Kamus Padanan Kategori Pasar Internasional di Detail Kartu \u0026 Panduan (mis. A1+ -\u003e Individual Total 2 Over 0.5, H1+ -\u003e Individual Total 1 Over 0.5)",
+                      "Pengecekan Force Update kini via GitHub API real-time (tanpa delay cache 5 menit) + tombol Refresh ikut cek update"
                   ]
 }
