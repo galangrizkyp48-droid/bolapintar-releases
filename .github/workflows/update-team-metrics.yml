@@ -1,0 +1,27 @@
+name: Update BolaPintar v3 Team Metrics
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Collect xG, Home/Away splits, ClubElo & FPL injuries
+        run: node scripts/build-team-metrics.mjs team_metrics.json
+      - name: Commit updated team_metrics.json
+        run: |
+          git config user.name "BolaPintar Bot"
+          git config user.email "bot@bolapintar.local"
+          git add team_metrics.json
+          git diff --cached --quiet || git commit -m "chore: auto-update v3 team_metrics.json (xG + ClubElo + FPL)"
+          git push
